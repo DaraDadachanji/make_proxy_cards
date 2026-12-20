@@ -1,0 +1,8 @@
+go/mpc-client
+go/mpc-client.exe
+cards/
+cookie.txt
+mpc-autofill/*
+
+input/
+output/
